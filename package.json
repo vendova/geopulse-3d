@@ -1,0 +1,14 @@
+{
+  "name": "geopulse-3d",
+  "version": "1.0.0",
+  "private": true,
+  "description": "GeoPulse 3D, a static site for the @geopulse.3d channel",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "serve": "python3 -m http.server 12000"
+  },
+  "devDependencies": {
+    "wrangler": "^4.20.0"
+  }
+}

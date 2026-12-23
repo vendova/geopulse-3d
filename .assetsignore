@@ -1,0 +1,14 @@
+.git
+.gitignore
+.github
+.agents
+.openhands
+.vercelignore
+.assetsignore
+node_modules
+package.json
+package-lock.json
+wrangler.jsonc
+vercel.json
+README.md
+*.md

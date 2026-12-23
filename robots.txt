@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://geopulse.3d/sitemap.xml
